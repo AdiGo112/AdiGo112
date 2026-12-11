@@ -81,7 +81,7 @@ avoid, what a contest really cost.
 <td width="104" align="center"><img src="assets/pearl-wora.gif" width="70" alt=""></td>
 <td>
 
-**[adityagorane.dev](https://adityagorane.vercel.app)** — portfolio as an engineering artifact
+**[adigo.in](https://adigo.in/)** — portfolio as an engineering artifact
 
 Case studies, a scroll-linked journey, a command palette, live stats served from
 a public API. There is a door hidden in the footer.
